@@ -16,7 +16,7 @@ class AnimalController extends Controller
     {
         $request->validate([
             'nombre' => 'required',
-            'tipo' => 'required|in:perro,gato,hámster,conejo',
+            'tipo' => 'required|in:perro,gato,ardilla,conejo,oveja',
             'peso' => 'required|numeric',
             'id_persona' => 'required|exists:duenos,id_persona'
         ]);
@@ -34,7 +34,7 @@ class AnimalController extends Controller
         $animal = Animal::findOrFail($id);
 
         $request->validate([
-            'tipo' => 'in:perro,gato,hámster,conejo',
+            'tipo' => 'in:perro,gato,ardilla,conejo,oveja',
             'peso' => 'numeric'
         ]);
 

@@ -11,7 +11,7 @@ return new class extends Migration
         Schema::create('animales', function (Blueprint $table) {
             $table->id('id_animal');
             $table->string('nombre');
-            $table->enum('tipo', ['perro', 'gato', 'hámster', 'conejo']);
+            $table->enum('tipo', ['perro', 'gato', 'ardilla', 'conejo', 'oveja']);
             $table->decimal('peso', 5, 2);
             $table->string('enfermedad')->nullable();
             $table->longText('comentarios')->nullable();
